@@ -1,0 +1,21 @@
+{
+  "name": "roblox-discord-role-checker",
+  "version": "1.0.0",
+  "description": "API server to check Discord roles for Roblox integration",
+  "main": "discord-bot.js",
+  "scripts": {
+    "start": "node discord-bot.js",
+    "dev": "nodemon discord-bot.js"
+  },
+  "keywords": ["roblox", "discord", "roles", "api", "bot"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.2",
+    "discord.js": "^14.14.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
